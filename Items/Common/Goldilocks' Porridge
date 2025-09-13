@@ -1,14 +1,19 @@
+Name: Goldilocks' Porridge
 Rarity: Common
 Description: Healing Orbs grant STRENGTH for 8 seconds and heal 10% more 
-Collection Bonus Text: (x5) 
+Collection Bonus Text: (x5) DMG +20 while STRENGTH status is active
 
 
 On pick-up:
 * None
+Active:
+* None
 Passive:
-* +15 Dream Shards upon spending a Star of Fate
+* Any character that picks up a healing orb in an ### radius around the player with Goldilocks' Porridge gives the player strength.
 Collection bonus:
-* +20 while the strength status buff is active on the player
+* None
 Notes:
-* Additional healing is additive or multiplicative?
-* ANY strength status or just from healing orbs?
+* Healing value rounds down when <=.5, rounds up when >.5
+* Each porridge provides an additive 10% healing, 25->27->30->32->35->37
+* Each orb adds an additional 8 seconds of strength
+* bonus effect: any strength status or only that from porridge?
